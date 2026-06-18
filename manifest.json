@@ -1,0 +1,16 @@
+{
+  "name": "Refugio Huellitas",
+  "short_name": "Huellitas",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#f7f0de",
+  "theme_color": "#a8c7ae",
+  "description": "Sitio web de adopción, voluntariado y tienda solidaria para un refugio de animalitos.",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'%3E%3Crect width='192' height='192' rx='36' fill='%233d7054'/%3E%3Ctext x='96' y='124' text-anchor='middle' font-size='96' fill='%23f7f0de'%3E%E2%99%A5%3C/text%3E%3C/svg%3E",
+      "sizes": "192x192",
+      "type": "image/svg+xml"
+    }
+  ]
+}

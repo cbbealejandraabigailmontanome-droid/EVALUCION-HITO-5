@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Agenda interactiva del Refugio Huellitas con creación y eliminación de eventos.">
+  <meta name="theme-color" content="#a8c7ae">
+  <title>Agenda | Refugio Huellitas</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <header class="site-header"><nav class="nav" aria-label="Navegación principal"><a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">♥</span><span>Refugio Huellitas</span></a><button class="nav-toggle" type="button" aria-label="Abrir menú" aria-expanded="false">☰</button><div class="nav-links"><a data-nav href="index.html">Inicio</a><a data-nav href="adopciones.html">Adopciones</a><a data-nav href="tienda.html">Tienda</a><a data-nav href="voluntariado.html">Voluntariado</a><a data-nav href="calendario.html">Agenda</a><a data-nav href="contacto.html">Contacto</a></div><button class="theme-toggle" type="button" aria-label="Cambiar tema">☾</button><a class="cta" href="contacto.html">Participar</a></nav></header>
+  <main id="contenido">
+    <section class="page-hero"><div class="container" data-reveal><span class="eyebrow">Calendario interactivo</span><h1>Agenda de actividades.</h1><p>Crea, revisa y elimina eventos desde el navegador. Los datos se guardan en LocalStorage.</p></div></section>
+    <section class="section">
+      <div class="container two-grid">
+        <form class="calendar-panel form-grid" data-event-form data-reveal>
+          <h2>Nuevo evento</h2>
+          <div class="field"><label for="date">Fecha</label><input id="date" name="date" type="date" required></div>
+          <div class="field"><label for="title">Actividad</label><input id="title" name="title" type="text" minlength="4" required></div>
+          <div class="field"><label for="place">Lugar</label><input id="place" name="place" type="text" minlength="3" required></div>
+          <button class="cta" type="submit">Guardar evento</button>
+        </form>
+        <div class="calendar-panel" data-reveal>
+          <h2>Próximas fechas</h2>
+          <div class="event-list" data-event-list></div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer"><div class="container"><p>© 2026 Refugio Huellitas</p><div class="social-row"><a href="https://facebook.com" aria-label="Facebook">fb</a><a href="https://instagram.com" aria-label="Instagram">ig</a><a href="https://linkedin.com" aria-label="LinkedIn">in</a></div></div></footer>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Conoce perros y gatos disponibles para adopción responsable en Refugio Huellitas.">
+  <meta name="theme-color" content="#a8c7ae">
+<!--TIPOGRAFÍA-->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Concert+One&display=swap" rel="stylesheet">
+
+  <title>Adopciones | Refugio Huellitas</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <header class="site-header">
+    <nav class="nav" aria-label="Navegación principal">
+      <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">♥</span><span>Refugio Huellitas</span></a>
+      <button class="nav-toggle" type="button" aria-label="Abrir menú" aria-expanded="false">☰</button>
+      <div class="nav-links"><a data-nav href="index.html">Inicio</a><a data-nav href="adopciones.html">Adopciones</a><a data-nav href="tienda.html">Tienda</a><a data-nav href="voluntariado.html">Voluntariado</a><a data-nav href="calendario.html">Agenda</a><a data-nav href="contacto.html">Contacto</a></div>
+      <button class="theme-toggle" type="button" aria-label="Cambiar tema">☾</button>
+      <a class="cta" href="contacto.html">Postular</a>
+    </nav>
+  </header>
+  <main id="contenido">
+    <section class="page-hero">
+      <div class="container" data-reveal>
+        <span class="eyebrow">Adopciones responsables</span>
+        <h1>Compañeros listos para una familia.</h1>
+        <p>Filtra por tipo y conoce a quienes esperan un hogar paciente, amoroso y estable.</p>
+      </div>
+    </section>
+    <section class="section">
+      <div class="container">
+        <div class="toolbar" aria-label="Filtros de adopción" data-reveal>
+          <button class="active" type="button" data-filter="all">Todos</button>
+          <button type="button" data-filter="perro">Perros</button>
+          <button type="button" data-filter="gato">Gatos</button>
+          <button type="button" data-filter="especial">Cuidado especial</button>
+        </div>
+        <div class="cards-grid">
+          <article class="pet-card" data-category="perro" data-reveal><img src="https://images.unsplash.com/photo-1587300003388-59208cc962cb?auto=format&fit=crop&w=700&q=80" alt="Perro mediano en adopción"><div class="content"><div class="tags"><span class="tag">Perro</span><span class="tag">2 años</span></div><h3>Bruno</h3><p>Juguetón, sociable y perfecto para una familia activa.</p><a class="cta" href="contacto.html">Adoptar</a></div></article>
+          <article class="pet-card" data-category="gato" data-reveal><img src="https://images.unsplash.com/photo-1574158622682-e40e69881006?auto=format&fit=crop&w=700&q=80" alt="Gato gris en adopción"><div class="content"><div class="tags"><span class="tag">Gato</span><span class="tag">1 año</span></div><h3>Mila</h3><p>Tranquila, curiosa y muy cariñosa con espacios serenos.</p><a class="cta" href="contacto.html">Adoptar</a></div></article>
+          <article class="pet-card" data-category="especial" data-reveal><img src="https://images.unsplash.com/photo-1537151625747-768eb6cf92b2?auto=format&fit=crop&w=700&q=80" alt="Perro pequeño rescatado"><div class="content"><div class="tags"><span class="tag">Especial</span><span class="tag">5 años</span></div><h3>Luna</h3><p>Necesita medicación ligera y muchísimo cariño constante.</p><a class="cta" href="contacto.html">Adoptar</a></div></article>
+          <article class="pet-card" data-category="perro" data-reveal><img src="https://images.unsplash.com/photo-1558788353-f76d92427f16?auto=format&fit=crop&w=700&q=80" alt="Perro grande mirando de lado"><div class="content"><div class="tags"><span class="tag">Perro</span><span class="tag">3 años</span></div><h3>Rocky</h3><p>Leal, obediente y fanático de los paseos largos.</p><a class="cta" href="contacto.html">Adoptar</a></div></article>
+          <article class="pet-card" data-category="gato" data-reveal><img src="https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?auto=format&fit=crop&w=700&q=80" alt="Gato naranja en adopción"><div class="content"><div class="tags"><span class="tag">Gato</span><span class="tag">8 meses</span></div><h3>Nube</h3><p>Dulce, pequeña y lista para aprender rutinas de casa.</p><a class="cta" href="contacto.html">Adoptar</a></div></article>
+          <article class="pet-card" data-category="especial" data-reveal><img src="https://images.unsplash.com/photo-1517849845537-4d257902454a?auto=format&fit=crop&w=700&q=80" alt="Perro con expresión alegre"><div class="content"><div class="tags"><span class="tag">Especial</span><span class="tag">7 años</span></div><h3>Toby</h3><p>Mayor, noble y agradecido. Ideal para un hogar tranquilo.</p><a class="cta" href="contacto.html">Adoptar</a></div></article>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer"><div class="container"><p>© 2026 Refugio Huellitas</p><div class="social-row"><a href="https://facebook.com" aria-label="Facebook">fb</a><a href="https://instagram.com" aria-label="Instagram">ig</a><a href="https://linkedin.com" aria-label="LinkedIn">in</a></div></div></footer>
+  <script src="script.js"></script>
+</body>
+</html>

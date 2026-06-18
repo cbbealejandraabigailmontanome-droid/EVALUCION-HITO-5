@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Formulario de contacto con validación front-end para adopciones, donaciones y voluntariado.">
+  <meta name="theme-color" content="#a8c7ae">
+  <title>Contacto | Refugio Huellitas</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <header class="site-header"><nav class="nav" aria-label="Navegación principal"><a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">♥</span><span>Refugio Huellitas</span></a><button class="nav-toggle" type="button" aria-label="Abrir menú" aria-expanded="false">☰</button><div class="nav-links"><a data-nav href="index.html">Inicio</a><a data-nav href="adopciones.html">Adopciones</a><a data-nav href="tienda.html">Tienda</a><a data-nav href="voluntariado.html">Voluntariado</a><a data-nav href="calendario.html">Agenda</a><a data-nav href="contacto.html">Contacto</a></div><button class="theme-toggle" type="button" aria-label="Cambiar tema">☾</button><a class="cta" href="#formulario">Escribir</a></nav></header>
+  <main id="contenido">
+    <section class="page-hero"><div class="container" data-reveal><span class="eyebrow">Hablemos</span><h1>Contacto y postulaciones.</h1><p>Escríbenos para adoptar, donar, reportar un caso o sumarte como voluntario.</p></div></section>
+    <section class="section">
+      <div class="container two-grid">
+        <form id="formulario" class="form-panel form-grid" data-validate novalidate data-reveal>
+          <h2>Formulario</h2>
+          <div class="field"><label for="name">Nombre completo</label><input id="name" name="name" type="text" minlength="3" required aria-describedby="name-error"><span class="error" id="name-error"></span></div>
+          <div class="field"><label for="email">Correo</label><input id="email" name="email" type="email" required aria-describedby="email-error"><span class="error" id="email-error"></span></div>
+          <div class="field"><label for="topic">Motivo</label><select id="topic" name="topic" required aria-describedby="topic-error"><option value="">Selecciona una opción</option><option>Adopción</option><option>Donación</option><option>Voluntariado</option><option>Reporte de rescate</option></select><span class="error" id="topic-error"></span></div>
+          <div class="field"><label for="message">Mensaje</label><textarea id="message" name="message" minlength="10" required aria-describedby="message-error"></textarea><span class="error" id="message-error"></span></div>
+          <button class="cta" type="submit">Enviar mensaje</button>
+          <div data-result aria-live="polite"></div>
+        </form>
+        <div class="form-panel" data-reveal>
+          <h2>Información</h2>
+          <p>Atendemos de lunes a sábado de 09:00 a 18:00. Para emergencias, describe ubicación exacta, estado del animalito y agrega un teléfono de contacto.</p>
+          <div class="section">
+            <article class="card"><span class="card-icon">@</span><h3>Redes</h3><p>Facebook, Instagram y LinkedIn como Refugio Huellitas.</p></article>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer"><div class="container"><p>© 2026 Refugio Huellitas</p><div class="social-row"><a href="https://facebook.com" aria-label="Facebook">fb</a><a href="https://instagram.com" aria-label="Instagram">ig</a><a href="https://linkedin.com" aria-label="LinkedIn">in</a></div></div></footer>
+  <script src="script.js"></script>
+</body>
+</html>

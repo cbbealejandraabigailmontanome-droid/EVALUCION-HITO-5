@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Tienda solidaria con carrito de compras, cantidades y totales para apoyar al refugio.">
+  <meta name="theme-color" content="#a8c7ae">
+  <title>Tienda solidaria | Refugio Huellitas</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <header class="site-header">
+    <nav class="nav" aria-label="Navegación principal">
+      <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">♥</span><span>Refugio Huellitas</span></a>
+      <button class="nav-toggle" type="button" aria-label="Abrir menú" aria-expanded="false">☰</button>
+      <div class="nav-links"><a data-nav href="index.html">Inicio</a><a data-nav href="adopciones.html">Adopciones</a><a data-nav href="tienda.html">Tienda</a><a data-nav href="voluntariado.html">Voluntariado</a><a data-nav href="calendario.html">Agenda</a><a data-nav href="contacto.html">Contacto</a></div>
+      <button class="theme-toggle" type="button" aria-label="Cambiar tema">☾</button>
+      <button class="cta" type="button" data-open-cart>Carrito (<span data-cart-count>0</span>)</button>
+    </nav>
+  </header>
+  <main id="contenido">
+    <section class="page-hero"><div class="container" data-reveal><span class="eyebrow">Compra con propósito</span><h1>Tienda solidaria.</h1><p>Cada producto ayuda a cubrir alimento, vacunas y rescates de emergencia.</p></div></section>
+    <section class="section">
+      <div class="container cards-grid">
+        <article class="product" data-product="alimento" data-name="Pack de alimento" data-price="85" data-image="https://images.unsplash.com/photo-1589924691995-400dc9ecc119?auto=format&fit=crop&w=700&q=80" data-reveal><img src="https://images.unsplash.com/photo-1589924691995-400dc9ecc119?auto=format&fit=crop&w=700&q=80" alt="Alimento para mascotas"><div class="content"><h3>Pack de alimento</h3><p>Donación equivalente a una semana de alimento.</p><span class="price">Bs 85.00</span><button class="cta" type="button" data-add-cart>Agregar</button></div></article>
+        <article class="product" data-product="cama" data-name="Cama abrigada" data-price="120" data-image="https://images.unsplash.com/photo-1601758174114-e711c0cbaa69?auto=format&fit=crop&w=700&q=80" data-reveal><img src="https://images.unsplash.com/photo-1601758174114-e711c0cbaa69?auto=format&fit=crop&w=700&q=80" alt="Cama para mascotas"><div class="content"><h3>Cama abrigada</h3><p>Para que un rescatado duerma seco y cómodo.</p><span class="price">Bs 120.00</span><button class="cta" type="button" data-add-cart>Agregar</button></div></article>
+        <article class="product" data-product="kit" data-name="Kit de limpieza" data-price="65" data-image="https://images.unsplash.com/photo-1601758228041-f3b2795255f1?auto=format&fit=crop&w=700&q=80" data-reveal><img src="https://images.unsplash.com/photo-1601758228041-f3b2795255f1?auto=format&fit=crop&w=700&q=80" alt="Productos de cuidado animal"><div class="content"><h3>Kit de limpieza</h3><p>Shampoo, toallas y artículos de higiene básica.</p><span class="price">Bs 65.00</span><button class="cta" type="button" data-add-cart>Agregar</button></div></article>
+      </div>
+    </section>
+  </main>
+  <aside class="cart-drawer" aria-label="Carrito de compras">
+    <div class="cart-head"><h2>Carrito</h2><button class="ghost" type="button" data-close-cart>Cerrar</button></div>
+    <div class="cart-items"></div>
+    <div class="cart-total"><span>Total</span><span data-cart-total>Bs 0.00</span></div>
+  </aside>
+  <footer class="footer"><div class="container"><p>© 2026 Refugio Huellitas</p><div class="social-row"><a href="https://facebook.com" aria-label="Facebook">fb</a><a href="https://instagram.com" aria-label="Instagram">ig</a><a href="https://linkedin.com" aria-label="LinkedIn">in</a></div></div></footer>
+  <script src="script.js"></script>
+</body>
+</html>
